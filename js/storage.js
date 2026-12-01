@@ -1,6 +1,7 @@
 
 const CLAVE_USUARIOS = "acme_usuarios";
 const CLAVE_EXAMENES = "acme_examenes";
+const CLAVE_ASIGNATURAS = "acme_asignaturas";
 
 // Obtener usuarios
 export function obtenerUsuarios() {
@@ -36,6 +37,16 @@ export function guardarExamenes(examenes) {
     localStorage.setItem(
         CLAVE_EXAMENES,
         JSON.stringify(examenes)
+    );
+
+}
+
+// Guardar asignaturas
+export function guardarAsignaturas(asignaturas) {
+
+    localStorage.setItem(
+        CLAVE_ASIGNATURAS,
+        JSON.stringify(asignaturas)
     );
 
 }

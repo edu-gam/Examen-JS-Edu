@@ -1,4 +1,4 @@
-
+import "./components/exam-management-2.js";
 import "./components/login-form.js";
 import "./components/app-dashboard.js";
 import "./components/user-management.js";
